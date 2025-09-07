@@ -1,0 +1,90 @@
+/* Base background style (applies to all) */
+.page-bg,
+.page-fade-green,
+.page-fade-green-alt,
+
+.page-portfolio {
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: background 1s ease-in-out;
+}
+
+.page-bg {
+  background: linear-gradient(
+    to top right,
+    white 0%,        
+    #1e90ff 50%,     
+    #ff0000 100%    
+  );
+}
+
+
+
+
+
+.page-fade-green {
+  background: radial-gradient(
+      ellipse at 80% 20%, 
+      rgba(34, 197, 94, 0.5), 
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse at 20% 80%, 
+      rgba(30, 144, 255, 0.3),  
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse at 50% 50%, 
+      rgba(255, 0, 0, 0.2),     
+      transparent 75%
+    ),
+    white;
+}
+
+
+.page-fade-green-alt {
+  background: radial-gradient(
+      ellipse at 20% 20%, 
+      rgba(34, 197, 94, 0.5), 
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse at 80% 80%, 
+      rgba(30, 144, 255, 0.3),  
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse at 50% 60%, 
+      rgba(255, 0, 0, 0.25),     
+      transparent 75%
+    ),
+    white;
+}
+
+
+.page-portfolio {
+  background: radial-gradient(
+      ellipse at 50% 20%, 
+      rgba(255, 200, 0, 0.7), 
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%, 
+      rgba(0, 120, 255, 0.6), 
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 50% 60%, 
+      rgba(120, 0, 255, 0.5), 
+      transparent 65%
+    ),
+    white;
+}
+
+
+
+
+
+
+
